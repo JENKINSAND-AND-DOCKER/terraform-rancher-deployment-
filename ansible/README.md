@@ -10,7 +10,7 @@ From the repository root, get the host line:
 terraform -chdir=terraform/examples/rancher-server output -raw ansible_inventory_host
 ```
 
-Create `ansible/inventory.ini` from `ansible/inventory.example.ini` and replace `<EC2_PUBLIC_IP>` with the Terraform output. Keep the SSH key path pointed at the private key for the AWS key pair `rancher0529`.
+Create `ansible/inventory.ini` from `ansible/inventory.example.ini` and replace `<EC2_PUBLIC_IP>` with the Terraform output. Keep the SSH key path pointed at the private key for the AWS key pair `lem`.
 
 Then run:
 

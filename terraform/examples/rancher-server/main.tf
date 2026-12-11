@@ -18,7 +18,7 @@ module "rancher" {
 
   name_prefix = "liontech-rancher"
   vpc_name    = "liontech-rancher-vpc"
-  key_name    = "rancher0529"
+  key_name    = "lem"
 
   allowed_rancher_cidrs = var.allowed_rancher_cidrs
   allowed_ssh_cidrs     = var.allowed_ssh_cidrs

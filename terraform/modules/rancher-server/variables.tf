@@ -61,7 +61,7 @@ variable "instance_type" {
 variable "key_name" {
   description = "EC2 key pair name for SSH access. The key pair must already exist in AWS."
   type        = string
-  default     = "rancher0529"
+  default     = "lem"
 }
 
 variable "associate_public_ip_address" {
