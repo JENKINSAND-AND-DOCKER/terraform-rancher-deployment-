@@ -55,7 +55,7 @@ variable "ami_id" {
 variable "instance_type" {
   description = "EC2 instance type for the Rancher server."
   type        = string
-  default     = "t2.medium"
+  default     = "t3.micro"
 }
 
 variable "key_name" {

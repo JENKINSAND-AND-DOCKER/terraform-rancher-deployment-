@@ -30,7 +30,7 @@ ansible-playbook -i ansible/inventory.ini ansible/playbook.yml
 
 - Rancher is exposed on HTTP `80` and HTTPS `443`.
 - SSH port `22` is open from anywhere by default with `allowed_ssh_cidrs = ["0.0.0.0/0"]`.
-- The default EC2 size is `t2.medium`.
+- The default EC2 size is `t3.micro`.
 - The default EC2 key pair name is `lem`; the key pair must already exist in AWS.
 - The default AMI is the latest Ubuntu 22.04 LTS amd64 image in the selected AWS region.
 - The module creates a VPC, public subnet, internet gateway, public route table, and outbound internet access by default.
